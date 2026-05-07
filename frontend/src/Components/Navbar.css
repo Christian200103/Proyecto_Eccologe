@@ -1,0 +1,161 @@
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* LOGO */
+.logo {
+  color: #ff385c;
+  cursor: pointer;
+}
+
+/* LINKS */
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.links a:hover {
+  color: #ff385c;
+}
+
+/* USUARIO */
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* BOTÓN */
+.usuario button {
+  background: #ff385c;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.usuario button:hover {
+  background: #e03150;
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 40px; /* 👈 dale más espacio lateral */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box; /* 🔥 evita desbordes */
+}
+
+/* visible */
+.navbar.visible {
+  transform: translateY(0);
+}
+
+/* oculto */
+.navbar.hidden {
+  transform: translateY(-100%);
+}
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* CARD DEL USUARIO */
+.usuario-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+
+  padding: 8px 14px;
+  border-radius: 50px;
+
+  cursor: pointer;
+  transition: all .3s ease;
+
+  border: 1px solid rgba(255,255,255,.15);
+}
+
+/* HOVER */
+.usuario-info:hover {
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.18);
+  box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+/* AVATAR */
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+
+  background: linear-gradient(135deg, #e03150, #e03150);
+
+  color: white;
+  font-weight: bold;
+  font-size: 17px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 4px 12px #e03150(37,99,235,.35);
+}
+
+/* TEXO */
+.nombre-usuario {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.nombre-usuario strong {
+  font-size: 14px;
+  color: white;
+}
+
+.nombre-usuario span {
+  font-size: 12px;
+  color: rgba(255,255,255,.7);
+}
+
+/* BOTÓN SALIR */
+.usuario button {
+  border: none;
+  background: #ef4444;
+  color: white;
+
+  padding: 10px 18px;
+  border-radius: 30px;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.usuario button:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}

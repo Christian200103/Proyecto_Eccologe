@@ -1,0 +1,87 @@
+/* CONTENEDOR */
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  
+
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGEN */
+.imagen {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* INFO */
+.info {
+  padding: 15px;
+}
+
+.descripcion {
+  font-size: 14px;
+  color: #555;
+}
+
+/* PRECIO */
+.precio {
+  font-weight: bold;
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* BOTÓN */
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #e03150; /* estilo Airbnb */
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e03150;
+}
+.titulo-cabanas {
+  text-align: center;
+  margin: 40px 0;
+  font-size: 28px;
+}
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 40px;
+  
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .contenedor {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+  .contenedor {
+    grid-template-columns: 1fr;
+  }
+}

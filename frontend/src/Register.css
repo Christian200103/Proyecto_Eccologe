@@ -1,0 +1,70 @@
+/* FONDO */
+.register-page {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+              url("/img/End.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.register-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,.2);
+}
+
+/* TITULOS */
+.register-card h2 {
+  margin-bottom: 5px;
+}
+
+.register-card p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* INPUTS */
+.register-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+.register-card input:focus {
+  border-color: #ff385c;
+}
+
+/* BOTÓN */
+.register-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #ff385c;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-card button:hover {
+  background: #ff385c;
+}
+
+/* LINK */
+.login-link {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ff385c;
+  cursor: pointer;
+}
